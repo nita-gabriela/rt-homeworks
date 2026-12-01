@@ -1,0 +1,6 @@
+config.properties
+secrets.h
+target/
+.idea/
+*.iml
+esp32_tracker/config.h
